@@ -1,0 +1,87 @@
+ATIVIDADES SCANF.
+Obs. Para resultados com duas casas decimais: (“%.2f”,resultado)
+
+1. Escreva um programa que leia um número inteiro e imprima o dobro desse número.
+
+2. Construir um programa que leia um valor numérico inteiro e apresente como
+resultado os seu valores sucessor e antecessor.
+
+3. Elaborar um programa que apresente o valor da conversão em real (R$) de um valor
+lido em dólar. O programa deve solicitar o valor da cotação do dólar de hoje e
+também a quantidade de dólares a serem convertidos.
+
+4. Faça um programa que leia o preço de uma mercadoria e a quantidade comprada,
+calcule e imprima o valor da compra.
+
+5. Escreva um programa que leia as dimensões de um retângulo e depois calcule e
+imprima a sua respectiva área e perímetro.
+
+6. Um programa que calcule a área de um triângulo.
+
+7. Um programa que calcule a área de uma circunferência, sendo Pi=3.14.
+
+8. Faça um programa que receba o ano de nascimento de uma pessoa e o ano atual,
+calcule e mostre:
+• a) a idade dessa pessoa.
+• b) quantos anos ela terá em 2045.
+
+9. Que calcule o estoque médio de uma peça. Sendo que ESTOQUEMEDIO =
+(QUANTIDADE MÍNIMA + QUANTIDADE MÁXIMA)/2
+10.Escreva um algoritmo para ler uma temperatura na escala Farenheit e exibir o
+equivalente em Celsius. Fórmula:
+
+11.Escreva um programa que leia o código de um funcionário, seu número de horas
+trabalhadas, o valor que recebe por hora. A seguir, mostre o seu código e o salário
+do funcionário.
+
+12. Faça um programa que receba o salário de um funcionário, calcule e mostre o valor
+do novo salário, sabendo-se que este recebeu um aumento de 20%. (20% é igual a
+20/100)
+
+13.Um garrafão de 20 litros, cheio de água, está com um furo que vaza 50ml a cada 30
+minutos. Faça um programa para calcular em quantas horas o garrafão estará vazio.
+
+14. Leia 4 variáveis A, B, C e D. A seguir, calcule e mostre a diferença do produto de A e
+B pelo produto de C e D (A*B-C*D).
+
+15.Escreva um programa que peça uma letra ao usuário. Em seguida, imprima um
+quadrado na tela colocando a letra lida no centro do quadrado.
+
+---
+|B|
+---
+
+16.Escreva um programa para ler as dimensões de uma parede de cozinha (largura e
+altura), calcular e escrever a quantidade de caixas de azulejos para se colocar na
+
+Rua Senador Accioly Filho, 298 - Cidade Industrial de Curitiba, Curitiba - PR, 81310-000
+parede (considere que não será descontada a área ocupada por portas e janelas).
+Cada caixa de azulejos possui 2,5 metros quadrados.
+
+17. Faça um programa que leia a idade de uma pessoa expressa em anos, meses e dias e
+mostre-a expressa apenas em dias.
+
+18. Faça um programa que leia as 3 notas de um aluno e calcule a média final deste
+aluno. Considerar que a média é ponderada e que o peso das notas é: 2, 3 e 5,
+respectivamente. (média ponderada é o somatório dos produtos de cada nota pelo
+seu peso, dividido pelo somatório de todos os pesos).
+
+19.O custo ao consumidor de um carro novo é a soma do custo de fábrica com a
+percentagem do distribuidor e dos impostos (aplicados ao custo de fábrica).
+Supondo que a percentagem do distribuidor seja de 28% e os impostos de 45%,
+escrever um programa que leia o custo de fábrica de um carro e escreva o custo ao
+consumidor.
+
+20.Escrever um programa que lê:
+• a porcentagem do IPI a ser acrescido no valor das peças
+• o código da peça 1, valor unitário da peça 1, quantidade de peças 1
+• o código da peça 2, valor unitário da peça 2, quantidade de peças 2
+O programa deve calcular o valor total a ser pago e apresentar o resultado.
+Fórmula : (valor1*quant1 + valor2*quant2)*(IPI/100 + 1)
+
+21.Uma loja vende bicicletas com um acréscimo de 50% sobre o preço de custo. Ela
+paga a cada vendedor 2 salários-mínimos mensais, mais uma comissão de 15% sobre
+o preço de custo de cada bicicleta vendida, dividida igualmente entre eles. Escreva
+um programa que leia o número de empregados da loja, o valor do salário-mínimo,
+o preço de custo de cada bicicleta, o número de bicicletas vendidas, calcule e
+escreva: o salário total de cada empregado e o lucro líquido da loja.
