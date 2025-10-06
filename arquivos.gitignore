@@ -1,0 +1,25 @@
+# Ignorar executáveis gerados
+*.exe
+*.out
+*.o
+*.obj
+*.vscode
+*.json
+
+# Arquivos de debug
+*.ilk
+*.pdb
+*.idb
+*.log
+
+# Diretórios comuns de build
+/build/
+/bin/
+/Debug/
+/Release/
+
+# Outros
+*.dll
+*.so
+*.a
+*.lib
