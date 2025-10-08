@@ -1,0 +1,24 @@
+# Ignorar arquivos e pastas do VSCode
+.vscode/
+*.code-workspace
+
+# Ignorar executáveis e objetos de compilação
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.out
+
+# Ignorar arquivos de build e temporários
+/build/
+/bin/
+/Debug/
+/Release/
+
+# Ignorar backups e logs
+*.log
+*.tmp
+*.bak
+
+# Ignorar tudo que não for código-fonte
+*.txt
