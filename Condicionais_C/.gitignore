@@ -19,6 +19,3 @@
 *.log
 *.tmp
 *.bak
-
-# Ignorar tudo que não for código-fonte
-*.txt
