@@ -1,0 +1,72 @@
+Atividades – parte 02 de Scanf
+
+1. Calcule o volume de uma caixa retangular (comprimento × largura × altura). Leia as três
+dimensões.
+
+2. Calcule o resto da divisão entre dois números inteiros. Leia o dividendo e o divisor (Use o
+operador %).
+
+3. Calcule o cubo de um número inteiro. Leia o número.
+
+4. Calcule o valor final com desconto de 15%. Leia o preço original do produto.
+
+5. Calcule a distância percorrida por um veículo em KM. Leia o tempo gasto (em horas) e a
+velocidade média (em KM/h).
+
+6. Calcule a área de um trapézio. Leia a base maior, base menor e altura.
+
+7. Converta um valor de minutos para horas e minutos. Leia o total de minutos.
+
+8. Calcule o valor do troco que deve ser dado ao cliente. Leia o valor total da compra e o valor
+pago pelo cliente.
+
+9. Calcule a taxa de juros simples (J = C * i * t). Leia o Capital (C), a taxa de juros (i) e o tempo
+(t).
+
+10. Converta um valor de quilômetros para milhas (1 km equivale a aproximadamente 0.621371
+milhas). Leia a distância em km.
+
+11. Calcule a média harmônica de três números. Leia os três números.
+
+12. Calcule a área de um losango. Leia o valor das duas diagonais.
+
+13. Calcule e imprima o quociente inteiro e o resto da divisão de dois números inteiros. Leia o
+dividendo e o divisor.
+
+14. Calcule o volume de um cilindro Use π=3.14159. Leia o raio (r) e a altura (h). Resultado com
+duias casas decimais.
+
+15. Converta um valor de metros para centímetros e milímetros. Leia o valor em metros.
+
+16. Calcule a potência de um número elevado a outro. Leia a base e o expoente.
+
+17. Calcule o consumo de combustível em KM/litro. Leia a distância total percorrida (em KM) e
+o total de combustível gasto (em litros).
+
+18. Calcule a duração total de um evento em segundos. Leia a duração em horas, minutos e
+segundos.
+
+19. Calcule o valor final do Imposto de Renda retido, dado um percentual. Leia o salário bruto e
+a taxa de imposto (ex: 12.5 para 12.5%).
+
+20. Calcule a soma dos dígitos de um número inteiro de três dígitos. Leia o número inteiro.
+
+21. Calcule o salário líquido após descontar o INSS (11%) e o Imposto de Renda (7.5%). Leia o
+salário bruto.
+
+22. Calcule a área da superfície de um cubo. Leia o comprimento da aresta.
+
+23. Calcule o valor final de um produto que teve dois aumentos percentuais sucessivos. Leia o
+preço original, o primeiro percentual de aumento e o segundo percentual.
+
+24. Calcule o volume de uma esfera
+
+25. Converta um valor de Celsius para Kelvin. Leia a temperatura em Celsius.
+
+26. Calcule a razão entre dois números (o quociente do primeiro pelo segundo). Leia os dois
+números.
+
+27. Inverta um número inteiro de dois dígitos. (Ex: 45 se torna 54). Leia o número de dois
+dígitos.
+
+28. Calcule a área lateral de um cone.

@@ -1,0 +1,25 @@
+1.Dados dois números inteiros A e B
+distintos, some 100 ao maior número e imprima.
+
+
+2.Álcool ou gasolina?  Faça um programa para descobrir se o álcool é
+vantajoso ou não em relação à gasolina. O cálculo é dividir o preço do litro do
+álcool pelo da gasolina. Se o resultado for inferior a 0,7, use álcool. Se for
+maior que 0,7, então a gasolina é melhor.
+
+3) Escreva um programa que receba dois números reais e um código de seleção do usuário. 
+Se o código digitado for 1, faça o algoritmo adicionar os dois números previamente digitados e mostrar o resultado; 
+se o código de seleção for 2, os números deverão ser multiplicados; 
+se o código de seleção for 3, o primeiro número deve ser dividido pelo segundo.
+
+4)  Faça um programa que receba duas notas, calcule e mostre a média aritmética e mensagem que está na tabela a seguir:
+- de 0 a 4.9: Reprovado
+- de 5 a 6.9: Recuperação
+- maior ou igual a 7: Aprovado
+
+5)     Classificar a nota de um aluno em conceitos (A, B, C, D, F).
+a.      nota for maior ou igual a 90, mensagem “Conceito: A (Excelente!)”
+b.      nota for maior ou igual a 80, mensagem “Conceito: B (Muito Bom)”
+c.       a nota for maior ou igual a 70, mensagem “Conceito: C (Bom)”
+d.      nota for maior ou igual a 60, mensagem “Conceito: D (Regular)”
+e.      “Conceito: F (Reprovado)”
